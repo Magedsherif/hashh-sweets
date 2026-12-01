@@ -1,0 +1,16 @@
+{
+  "name": "هَشّ HASHH Donuts | دوناتس وبامبوليني فريش",
+  "short_name": "HASHH",
+  "description": "دوناتس وبامبوليني فريش بالطلب، بتوصلك سخنة وطازة في دمياط.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e0d09",
+  "theme_color": "#1e0d09",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
